@@ -5,6 +5,18 @@ title: 登壇した皆様
 
 # JDDUG に登壇頂いた皆様
 
+## Meetup#23 @沖縄
+
+| #      | Contents                                                        | Speaker |
+| ------ | ---------------------------------------------------------------- | ------- |
+| 1      | Datadog を OTel にするメリットを考察する - 3方式を実測して確かめる | 清家    |
+| 2      | Datadogで始める オブザーバビリティ入門                            | 上地    |
+| 3      | 初学者向け 分散トレーシングとDatadog                               | 高原    |
+| 4      | きみは Test Impact Analysis を知っているか                        | 吉岩    |
+| ------ | ------                                                             | ------  |
+| LT1    | Cloud SIEM を見守る Bits Security Analyst を見守る私               | 二橋    |
+| LT2    | RUMの基本と今後楽しみな新機能                                      | 川崎    |
+
 ## Meetup#22 @大阪
 
 | #      | Contents                                                                   | Speaker               |

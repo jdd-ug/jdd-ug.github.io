@@ -7,3 +7,5 @@ _site/
 vendor/
 # macOS
 .DS_Store
+# Local Ruby version manager (mise)
+mise.toml
