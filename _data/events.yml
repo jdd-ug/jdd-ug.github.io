@@ -19,6 +19,12 @@
 # connpass_url、report_slug、image_urlは未定であれば省略できます。
 # image_urlを省略すると、イベント名のプレースホルダーを表示します。
 
+- number: 23
+  date: 2026-11-20
+  location: 沖縄
+  connpass_url: https://datadog-jp.connpass.com/event/404680/
+  image_url: /assets/images/jddug23/0999_allattendee.jpg
+
 - number: 24
   date: 2026-11-12
   location: 東京
