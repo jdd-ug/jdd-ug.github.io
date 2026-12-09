@@ -46,11 +46,13 @@ _JDDUG6 の時に撮影した集合写真_
 </style>
 
 <div class="event-images">
-  <!--
-  <a href="https://datadog-jp.connpass.com/event/410218/">
-    <img src="https://media.connpass.com/thumbs/c2/8c/c28c3a63c0b20cb3eb339a2b3fa216ba.png" alt="Japan Datadog User Group Meetup #24 @東京">
+  <a href="https://datadog-jp.connpass.com/event/410530/">
+    <img src="https://media.connpass.com/thumbs/13/44/13447ecfde5807c99a935be305a671db.png" alt="Japan Datadog User Group Meetup #25 @福岡">
   </a>
-  -->
+
+  <a href="https://datadog-jp.connpass.com/event/415396/">
+    <img src="https://media.connpass.com/thumbs/99/5d/995dbaa21837a77371792ad87857d75a.png" alt="Japan Datadog User Group Meetup #26 @大阪">
+  </a>
 </div>
 
 
